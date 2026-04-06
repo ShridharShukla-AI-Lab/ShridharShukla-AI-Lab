@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Hi, I'm Shridhar Shukla 👋
-Interested in AI, Machine Learning, and Data Science.
-Currently building ML projects and exploring recommendation systems.
+Interested in AI, Machine Learning, and Data Science.<br />
+Currently building ML projects and exploring AI research.
