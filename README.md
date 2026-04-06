@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Hi, I'm Shridhar Shukla 👋
+Interested in AI, Machine Learning, and Data Science.
+Currently building ML projects and exploring recommendation systems.
